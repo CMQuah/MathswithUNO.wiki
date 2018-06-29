@@ -14,7 +14,7 @@ Maths with UNO is a educational web-based game for kids. It requires the players
 To play the game all you need is to drag the index.html to any browser. (For v2)
 
 ## Game Description
-At the start of the game, two decks of cards will be given. The computer will automatically generate two random colour number cards from each side of the decks. Player will be required to draw one card from any side of the decks during their turn. The player is required to solve a mathematic equation based on the card they placed with a random generated maths operator. To clear the stage the player would have to achieve the targeted point within the number moves given.
+At the start of the game, two decks of cards will be given. The computer will automatically generate 2 random colour number cards from each side of the decks. Player will be given 4 cards (power cards and number cards included) during their turn. The player is required to solve a mathematics equation based on the card they placed with a random generated maths operator. To clear the stage the player would have to achieve the targeted point within the number moves given.
 
 # Objectives 🎯
 •	To encourage players to solve mathematical problem faster. 
